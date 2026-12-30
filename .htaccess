@@ -1,0 +1,3 @@
+Options -Indexes
+# Hide the Git folder and other dot files from the browser
+RedirectMatch 404 "/\.(git|gitignore)"
