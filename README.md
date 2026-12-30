@@ -6,6 +6,215 @@ Built with plain PHP 8, MySQL/MariaDB, HTML, CSS and JavaScript. No framework an
 
 The look: light gradients, 3D icons, and a front page whose scene turns in 3D as you scroll. Job seekers see sky blue, employers see peach, and a match mixes the two.
 
+## Screenshots
+
+All pictures use the sample data. Click a picture to see it full size.
+
+### Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/screenshots/welcome-1-opening.webp"><img src="docs/screenshots/welcome-1-opening.webp" alt="Front page"></a><br>Front page</td>
+    <td width="50%" valign="top"><a href="docs/screenshots/seeker-home.webp"><img src="docs/screenshots/seeker-home.webp" alt="Job seeker: job cards"></a><br>Job seeker: job cards</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/screenshots/employer-home.webp"><img src="docs/screenshots/employer-home.webp" alt="Employer: candidate cards"></a><br>Employer: candidate cards</td>
+    <td width="50%" valign="top"><a href="docs/screenshots/seeker-match.webp"><img src="docs/screenshots/seeker-match.webp" alt="Match"></a><br>Match</td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Front page</b> (7)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-1-opening.webp"><img src="docs/screenshots/welcome-1-opening.webp" alt="Opening"></a><br>Opening</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-2-swipe.webp"><img src="docs/screenshots/welcome-2-swipe.webp" alt="One job at a time"></a><br>One job at a time</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-3-employer-side.webp"><img src="docs/screenshots/welcome-3-employer-side.webp" alt="The employer side"></a><br>The employer side</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-4-match.webp"><img src="docs/screenshots/welcome-4-match.webp" alt="Both say yes"></a><br>Both say yes</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-5-interview.webp"><img src="docs/screenshots/welcome-5-interview.webp" alt="Interview link"></a><br>Interview link</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-6-questions.webp"><img src="docs/screenshots/welcome-6-questions.webp" alt="Setup questions"></a><br>Setup questions</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/welcome-7-both-sides.webp"><img src="docs/screenshots/welcome-7-both-sides.webp" alt="One account, both sides"></a><br>One account, both sides</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Account</b> (5)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/signup.webp"><img src="docs/screenshots/signup.webp" alt="Create account"></a><br>Create account</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/signin.webp"><img src="docs/screenshots/signin.webp" alt="Sign in"></a><br>Sign in</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/phone.webp"><img src="docs/screenshots/phone.webp" alt="Verify phone"></a><br>Verify phone</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/otp.webp"><img src="docs/screenshots/otp.webp" alt="Enter the code (test mode)"></a><br>Enter the code (test mode)</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/choose-role.webp"><img src="docs/screenshots/choose-role.webp" alt="Choose a role"></a><br>Choose a role</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Job seeker setup</b> (13)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-01-name.webp"><img src="docs/screenshots/seeker-setup-01-name.webp" alt="1. Name"></a><br>1. Name</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-02-age.webp"><img src="docs/screenshots/seeker-setup-02-age.webp" alt="2. Age"></a><br>2. Age</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-03-location.webp"><img src="docs/screenshots/seeker-setup-03-location.webp" alt="3. Location"></a><br>3. Location</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-04-nationality.webp"><img src="docs/screenshots/seeker-setup-04-nationality.webp" alt="4. Nationality"></a><br>4. Nationality</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-05-qualification.webp"><img src="docs/screenshots/seeker-setup-05-qualification.webp" alt="5. Qualification"></a><br>5. Qualification</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-06-tickets.webp"><img src="docs/screenshots/seeker-setup-06-tickets.webp" alt="6. Tickets"></a><br>6. Tickets</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-07-experience.webp"><img src="docs/screenshots/seeker-setup-07-experience.webp" alt="7. Experience"></a><br>7. Experience</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-08-salary.webp"><img src="docs/screenshots/seeker-setup-08-salary.webp" alt="8. Expected salary"></a><br>8. Expected salary</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-09-employment-type.webp"><img src="docs/screenshots/seeker-setup-09-employment-type.webp" alt="9. Employment type"></a><br>9. Employment type</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-10-industries.webp"><img src="docs/screenshots/seeker-setup-10-industries.webp" alt="10. Industries"></a><br>10. Industries</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-crop.webp"><img src="docs/screenshots/seeker-setup-crop.webp" alt="11. Crop the picture"></a><br>11. Crop the picture</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-11-picture.webp"><img src="docs/screenshots/seeker-setup-11-picture.webp" alt="11. Picture"></a><br>11. Picture</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-setup-12-cv.webp"><img src="docs/screenshots/seeker-setup-12-cv.webp" alt="12. CV"></a><br>12. CV</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Employer setup</b> (9)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-01-company-name.webp"><img src="docs/screenshots/employer-setup-01-company-name.webp" alt="1. Company name"></a><br>1. Company name</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-02-location.webp"><img src="docs/screenshots/employer-setup-02-location.webp" alt="2. Location"></a><br>2. Location</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-03-industry.webp"><img src="docs/screenshots/employer-setup-03-industry.webp" alt="3. Industry"></a><br>3. Industry</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-04-position.webp"><img src="docs/screenshots/employer-setup-04-position.webp" alt="4. Position"></a><br>4. Position</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-05-employment-type.webp"><img src="docs/screenshots/employer-setup-05-employment-type.webp" alt="5. Employment type"></a><br>5. Employment type</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-06-salary.webp"><img src="docs/screenshots/employer-setup-06-salary.webp" alt="6. Salary"></a><br>6. Salary</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-07-job-detail.webp"><img src="docs/screenshots/employer-setup-07-job-detail.webp" alt="7. Job detail"></a><br>7. Job detail</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-crop.webp"><img src="docs/screenshots/employer-setup-crop.webp" alt="8. Crop the logo"></a><br>8. Crop the logo</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-setup-08-logo.webp"><img src="docs/screenshots/employer-setup-08-logo.webp" alt="8. Logo"></a><br>8. Logo</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Job seeker</b> (14)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-home.webp"><img src="docs/screenshots/seeker-home.webp" alt="Home: job cards"></a><br>Home: job cards</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-swipe.webp"><img src="docs/screenshots/seeker-swipe.webp" alt="Swiping a card"></a><br>Swiping a card</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-match.webp"><img src="docs/screenshots/seeker-match.webp" alt="Match"></a><br>Match</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-job-details.webp"><img src="docs/screenshots/seeker-job-details.webp" alt="Job details"></a><br>Job details</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-apply-invited.webp"><img src="docs/screenshots/seeker-apply-invited.webp" alt="Apply: Invited"></a><br>Apply: Invited</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-apply-applied.webp"><img src="docs/screenshots/seeker-apply-applied.webp" alt="Apply: Applied"></a><br>Apply: Applied</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-apply-more.webp"><img src="docs/screenshots/seeker-apply-more.webp" alt="Apply: More jobs for you"></a><br>Apply: More jobs for you</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-empty.webp"><img src="docs/screenshots/seeker-empty.webp" alt="No search results"></a><br>No search results</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-interviews.webp"><img src="docs/screenshots/seeker-interviews.webp" alt="Interviews"></a><br>Interviews</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-notifications.webp"><img src="docs/screenshots/seeker-notifications.webp" alt="Notifications"></a><br>Notifications</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-notify-settings.webp"><img src="docs/screenshots/seeker-notify-settings.webp" alt="Notification settings"></a><br>Notification settings</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-plans.webp"><img src="docs/screenshots/seeker-plans.webp" alt="Plans"></a><br>Plans</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-profile.webp"><img src="docs/screenshots/seeker-profile.webp" alt="Profile"></a><br>Profile</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/seeker-edit-profile.webp"><img src="docs/screenshots/seeker-edit-profile.webp" alt="Edit profile"></a><br>Edit profile</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Employer</b> (18)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-home.webp"><img src="docs/screenshots/employer-home.webp" alt="Home: candidate cards"></a><br>Home: candidate cards</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-swipe.webp"><img src="docs/screenshots/employer-swipe.webp" alt="Swiping a card"></a><br>Swiping a card</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-candidate.webp"><img src="docs/screenshots/employer-candidate.webp" alt="Candidate profile"></a><br>Candidate profile</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-post-job.webp"><img src="docs/screenshots/employer-post-job.webp" alt="Post a job"></a><br>Post a job</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-edit-job.webp"><img src="docs/screenshots/employer-edit-job.webp" alt="Edit a job"></a><br>Edit a job</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-job-details.webp"><img src="docs/screenshots/employer-job-details.webp" alt="Job details"></a><br>Job details</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-search-people.webp"><img src="docs/screenshots/employer-search-people.webp" alt="Search: People"></a><br>Search: People</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-invite.webp"><img src="docs/screenshots/employer-invite.webp" alt="Invite to a job"></a><br>Invite to a job</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-search-job.webp"><img src="docs/screenshots/employer-search-job.webp" alt="Search: Job"></a><br>Search: Job</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-delete-job.webp"><img src="docs/screenshots/employer-delete-job.webp" alt="Delete a job"></a><br>Delete a job</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-search-invited.webp"><img src="docs/screenshots/employer-search-invited.webp" alt="Search: Invited"></a><br>Search: Invited</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-search-applied.webp"><img src="docs/screenshots/employer-search-applied.webp" alt="Search: Applied"></a><br>Search: Applied</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-interviews.webp"><img src="docs/screenshots/employer-interviews.webp" alt="Interviews"></a><br>Interviews</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-notifications.webp"><img src="docs/screenshots/employer-notifications.webp" alt="Notifications"></a><br>Notifications</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-notify-settings.webp"><img src="docs/screenshots/employer-notify-settings.webp" alt="Notification settings"></a><br>Notification settings</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-plans.webp"><img src="docs/screenshots/employer-plans.webp" alt="Plans"></a><br>Plans</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-profile.webp"><img src="docs/screenshots/employer-profile.webp" alt="Profile"></a><br>Profile</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/employer-edit-profile.webp"><img src="docs/screenshots/employer-edit-profile.webp" alt="Edit profile"></a><br>Edit profile</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>Other pages</b> (2)</summary>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><a href="docs/screenshots/plans-expired.webp"><img src="docs/screenshots/plans-expired.webp" alt="Trial has ended"></a><br>Trial has ended</td>
+    <td width="50%" valign="top"><a href="docs/screenshots/not-found.webp"><img src="docs/screenshots/not-found.webp" alt="Page not found"></a><br>Page not found</td>
+  </tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>On a phone</b> (6)</summary>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/mobile-welcome.webp"><img src="docs/screenshots/mobile-welcome.webp" alt="Front page"></a><br>Front page</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/mobile-signin.webp"><img src="docs/screenshots/mobile-signin.webp" alt="Sign in"></a><br>Sign in</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/mobile-seeker-home.webp"><img src="docs/screenshots/mobile-seeker-home.webp" alt="Job cards"></a><br>Job cards</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="docs/screenshots/mobile-seeker-apply.webp"><img src="docs/screenshots/mobile-seeker-apply.webp" alt="Apply"></a><br>Apply</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/mobile-employer-home.webp"><img src="docs/screenshots/mobile-employer-home.webp" alt="Candidate cards"></a><br>Candidate cards</td>
+    <td width="33%" valign="top"><a href="docs/screenshots/mobile-employer-search.webp"><img src="docs/screenshots/mobile-employer-search.webp" alt="Search"></a><br>Search</td>
+  </tr>
+</table>
+
+</details>
+
 ## Set up on XAMPP
 
 1. Copy the `hireswipe` folder into `C:\xampp\htdocs\`.
@@ -46,7 +255,7 @@ config/        settings (config.php is not committed)
 database/      hireswipe.sql
 tools/         scripts that made the 3D icons (not needed to run the site)
 storage/       uploads, logs and sessions, blocked from the browser
-docs/          user guide
+docs/          user guide and screenshots
 ```
 
 A request goes: `public/index.php` checks sign-in, role, plan and CSRF, then calls the controller from `routes.php`. The controller uses models and shows a view.
